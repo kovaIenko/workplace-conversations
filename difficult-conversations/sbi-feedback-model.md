@@ -89,7 +89,7 @@ SBI is the smallest of the common feedback models: it shapes one message. [Radic
 
 ## How SoftTrainer trains SBI feedback
 
-In SoftTrainer, a manager says the feedback aloud to an AI employee who answers back. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the manager must credit her win, explain the risk in business terms and agree a joint plan.
+In SoftTrainer’s [AI roleplay training](https://thesofttrainer.com/blog/ai-roleplay-training), a manager says the feedback aloud to an AI employee who answers back. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the manager must credit her win, explain the risk in business terms and agree a joint plan.
 
 The report gives a level for each competency, and each level has lines from the talk as evidence. So the manager sees if they named a behaviour or used a label. The [methodology](https://thesofttrainer.com/methodology) explains the scale and why only a new assessment changes a level.
 

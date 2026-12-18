@@ -96,7 +96,7 @@ We agree with the risk, and the company’s own page warns about it too. The ans
 
 ## How SoftTrainer trains Radical Candor conversations
 
-In SoftTrainer, a manager talks by voice to an AI employee who reacts as a real person does. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the payments code can double-charge customers.
+In SoftTrainer’s [AI roleplay training](https://thesofttrainer.com/blog/ai-roleplay-training), a manager talks by voice to an AI employee who reacts as a real person does. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the payments code can double-charge customers.
 
 The manager must credit her win and say the risk plainly, which is care and challenge in one talk. The report gives a level for each competency with lines of the talk as evidence, and the [methodology](https://thesofttrainer.com/methodology) shows how a new assessment after 90 days shows the change.
 

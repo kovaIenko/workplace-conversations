@@ -108,6 +108,8 @@ Where the sentence is missing, ask in the next call: "How did your company choos
 
 To hear that question in a full meeting, read [a discovery call with a person who does not own the budget](https://thesofttrainer.com/blog/discovery-call-example). For the insight that opens such a meeting, see [The Challenger Sale](https://thesofttrainer.com/blog/the-challenger-sale). For the questions about the problem, use [SPIN](https://thesofttrainer.com/blog/spin-selling-questions).
 
+The economic buyer also decides at renewal, when the price goes up. For that talk, see [a price increase letter and the call after it](https://thesofttrainer.com/blog/price-increase-letter).
+
 ## Questions and answers
 
 ### What is the difference between MEDDIC and BANT?

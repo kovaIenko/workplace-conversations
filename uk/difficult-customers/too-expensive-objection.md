@@ -83,7 +83,7 @@
 >
 > - Антон Петрухін, Ringostat, Finance.ua, [Джерело](https://news.finance.ua/ua/news/-/478138/anton-petruhin-shho-robyty-koly-kliyent-govoryt-dorogo-i-ya-podumayu)
 
-У нашому [дослідженні з понад 130 HR- і L&D-лідерами](https://thesofttrainer.com/ua/blog/what-130-hr-leaders-told-us) (жовтень 2024 - березень 2026) близько 30% назвали реалістичні симуляції і рольові ігри методом, який вони згадують найчастіше. Як перевірити таку навичку в команди за однією шкалою, показує кейс [з 60 до 10 хвилин на людину](https://thesofttrainer.com/ua/blog/from-60-to-10-minutes). Щоб почути, як звучить ваша відповідь на ціну, [спробуйте розмову](https://thesofttrainer.com/ua/try) з AI-співрозмовником.
+У нашому [дослідженні з понад 130 HR- і L&D-лідерами](https://thesofttrainer.com/ua/blog/what-130-hr-leaders-told-us) (жовтень 2024 - березень 2026) близько 30% назвали реалістичні симуляції і рольові ігри методом, який вони згадують найчастіше. Як перевірити таку навичку в команди за однією шкалою, показує кейс [з 60 до 10 хвилин на людину](https://thesofttrainer.com/ua/blog/from-60-to-10-minutes). Щоб почути, як звучить ваша відповідь на ціну, [спробуйте розмову](https://thesofttrainer.com/ua/try?sim=14351) з AI-співрозмовником.
 
 ## Що зробити завтра
 

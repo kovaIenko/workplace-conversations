@@ -82,9 +82,9 @@ We agree that a person deserves a fair chance, and the written plan is that chan
 
 ## How SoftTrainer trains this conversation
 
-In SoftTrainer, a manager practises a hard talk by voice with an AI character in a situation from real work. In one public scenario the manager tells Daniel Mercer, a senior engineer, that he did not get the promotion. The manager must say the decision plainly and agree a path, the same skill as in the first minute of a termination.
+In SoftTrainer’s [AI roleplay training](https://thesofttrainer.com/blog/ai-roleplay-training), a manager practises a hard talk by voice with an AI character in a situation from real work. In one public scenario the manager tells Daniel Mercer, a senior engineer, that he did not get the promotion. The manager must say the decision plainly and agree a path, the same skill as in the first minute of a termination.
 
-The report gives a level for each competency, with evidence from the conversation, and each practice run ends with one next step. You can [try a hard conversation by voice](https://thesofttrainer.com/try).
+The report gives a level for each competency, with evidence from the conversation, and each practice run ends with one next step. You can [try a hard conversation by voice](https://thesofttrainer.com/try?sim=14851).
 
 ## What to do tomorrow
 

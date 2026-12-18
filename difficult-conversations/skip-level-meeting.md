@@ -105,7 +105,7 @@ The fix is the order of the talks: tell the manager first, listen in the meeting
 
 Skip level meetings often find a talk that a manager avoids. In SoftTrainer the manager trains that talk by voice with an AI character, for example Daniel Mercer, a senior engineer who did not get the promotion that his peer got.
 
-The manager must say the decision plainly, own what was promised and agree a path. The report gives a level for each competency with lines of the talk as evidence. [Try a conversation](https://thesofttrainer.com/try) before you plan a programme.
+The manager must say the decision plainly, own what was promised and agree a path. The report gives a level for each competency with lines of the talk as evidence. [Try a conversation](https://thesofttrainer.com/try?sim=14851) before you plan a programme.
 
 ## Write your three questions before the next skip level
 

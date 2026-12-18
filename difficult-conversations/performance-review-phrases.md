@@ -95,7 +95,7 @@ We agree that a phrase cannot repair a year of silence; the same article says th
 
 ## How SoftTrainer trains the review conversation
 
-The skill is to say it to a person who disagrees. In SoftTrainer, a manager practises by voice with an AI employee. In one public scenario, Daniel Mercer, a senior engineer, did not get the promotion that his peer got, and the manager must say the decision plainly and agree a path forward.
+The skill is to say it to a person who disagrees. In SoftTrainer, a manager practises by voice in [AI roleplay training](https://thesofttrainer.com/blog/ai-roleplay-training). In one public scenario, Daniel Mercer, a senior engineer, did not get the promotion that his peer got, and the manager must say the decision plainly and agree a path forward.
 
 The report gives a level for each competency, and each level has lines from the talk as evidence; the [methodology](https://thesofttrainer.com/methodology) explains the scale.
 

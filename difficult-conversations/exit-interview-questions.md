@@ -111,7 +111,7 @@ The format matters less than what happens to the answers. In [Harvard Business R
 
 ## How SoftTrainer trains the talk before the exit
 
-In one public SoftTrainer scenario, Daniel Mercer, a senior engineer, did not get the promotion; his peer did. The manager must say the decision plainly, own what was promised, find out what is at stake and agree a path.
+In one public SoftTrainer [AI roleplay](https://thesofttrainer.com/blog/ai-roleplay-training) scenario, Daniel Mercer, a senior engineer, did not get the promotion; his peer did. The manager must say the decision plainly, own what was promised, find out what is at stake and agree a path.
 
 The report gives a level for each competency with lines of the talk as evidence. The [methodology](https://thesofttrainer.com/methodology) repeats the assessment after 90 days.
 

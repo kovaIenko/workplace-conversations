@@ -110,6 +110,8 @@ MEDDIC виграє, коли рішення ухвалює група і уго
 
 Як це питання звучить у цілій розмові, покаже [discovery-зустріч з людиною без бюджету](https://thesofttrainer.com/ua/blog/discovery-call-example). Про факт, з якого варто почати, читайте в розборі [Challenger Sale](https://thesofttrainer.com/ua/blog/the-challenger-sale), а питання про проблему дає [SPIN](https://thesofttrainer.com/ua/blog/spin-selling-questions).
 
+Людина з бюджетом вирішує і під час продовження договору, коли ціна зростає. Для цієї розмови є [лист про підвищення ціни і розмова після нього](https://thesofttrainer.com/ua/blog/price-increase-letter).
+
 ## Питання і відповіді
 
 ### Чим MEDDIC відрізняється від BANT?

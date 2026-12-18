@@ -101,7 +101,7 @@ Gallo also names the limit: with a vindictive manager, or in a company that puni
 
 The public scenarios of SoftTrainer have no talk with your own boss yet. They put you in the manager’s chair, which shows the talk from the other side. You speak by voice with Daniel Mercer, a senior engineer who did not get the promotion, and you hear which words make a person in power listen or defend.
 
-You must say the decision plainly, own what was promised and agree a path. The report gives a level for each competency with lines of the talk as evidence. You can [try the conversation](https://thesofttrainer.com/try) before your own one.
+You must say the decision plainly, own what was promised and agree a path. The report gives a level for each competency with lines of the talk as evidence. You can [try the conversation](https://thesofttrainer.com/try?sim=14851) before your own one.
 
 ## Send one early warning today
 
