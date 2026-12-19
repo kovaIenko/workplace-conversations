@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/never-split-the-difference
 
-Kristina Rohovynska | Published: 2026-11-30
+Kristina Rohovynska | Published: 2026-11-30 | Updated: 2026-12-19
 
 Never Split the Difference by Chris Voss gives support and sales teams a clear set of listening tools: mirrors, labels, calibrated questions and the summary that gets "that’s right". The book explains the tools well; this article shows each one in a customer call and where agents fail with it.
 
@@ -68,7 +68,7 @@ Next to a general course on active listening, the book gives ready phrases for a
 
 The company itself points to training for the practice: reading alone does not change how you respond. Black Swan sells [live training](https://www.blackswanltd.com/live-events) for that, and its [text on tonality](https://www.blackswanltd.com/newsletter/what-is-the-black-swan-groups-negotiation-9-n9) says that you must practise your tone in low-stakes situations. For a large support team, a live event for each agent is hard to arrange.
 
-Our own data shows the size of that gap. In a [case study with a European tech company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 11 support agents did voice simulations, and 89% of them had critical skill gaps that manual review did not show. After the pilot, L&D chose to train paraphrasing, response structure and trust-building.
+In a [case study with a European tech company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 11 support agents completed the assessment. A common mistake was repeating an unanswered question word for word. After the pilot, L&D chose to train paraphrasing, response structure and trust-building.
 
 ## The opposite view: a book of stories
 

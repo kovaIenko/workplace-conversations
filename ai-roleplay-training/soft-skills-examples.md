@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/soft-skills-examples
 
-Ruslan Kovalenko | Published: 2026-12-13
+Ruslan Kovalenko | Published: 2026-12-13 | Updated: 2026-12-19
 
 These 12 soft skills examples come in four groups: listening, feedback, conflict and influence. Each skill has a weak phrase, a strong phrase and the reason why the strong one works, because a skill shows in what a person says.
 
@@ -78,7 +78,7 @@ A common objection is that soft skills are character, and an adult’s character
 
 We agree that a trait changes slowly. ==A phrase in one moment is a trainable behaviour.== In the same interview, Volianska advises adults to copy the behaviour of people they admire, which is practice too.
 
-Our data shows why the practice must be measured. In a [case study of a European IoT security company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 89% of the assessed support agents had critical skill gaps that manual review did not show. In our [130+ interviews with HR and L&D leaders](https://thesofttrainer.com/blog/what-130-hr-leaders-told-us) (October 2024 - March 2026), about 30% said that feedback is too rare and too subjective to change behaviour.
+Our data shows why the practice must be measured. In a [case study of a European IoT security company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 10 of 11 support agents made at least one error on their first attempts. In our [130+ interviews with HR and L&D leaders](https://thesofttrainer.com/blog/what-130-hr-leaders-told-us) (October 2024 - March 2026), about 30% said that feedback is too rare and too subjective to change behaviour.
 
 ## How SoftTrainer trains these phrases
 

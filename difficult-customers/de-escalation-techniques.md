@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/de-escalation-techniques
 
-Kristina Rohovynska | Published: 2026-11-24 | Updated: 2026-11-27
+Kristina Rohovynska | Published: 2026-11-24 | Updated: 2026-12-19
 
 De-escalation techniques lower the tension so that the agent and the customer can solve the problem. The order matters: listen first, name the feeling, then move to facts and a next step with a time.
 
@@ -86,7 +86,7 @@ We agree. An agent who knows the seven techniques can still say "please calm dow
 
 In SoftTrainer, the agent talks by voice to an AI customer. In one public scenario the customer is Emma Clarke, a bakery owner whom the company charged twice and who waited 22 minutes to reach the company. The agent must lower the tension, give an honest time and agree clear next steps.
 
-The report gives a level for each competency, with the lines of the conversation as evidence. In a pilot, a European IoT security company [assessed 11 support agents this way](https://thesofttrainer.com/case-studies/european-tech-company-assessment). 89% of them had critical skill gaps that manual review did not show, and tension reduction was one of the four measured competencies.
+The report gives a level for each competency, with the lines of the conversation as evidence. In a pilot, a European IoT security company [assessed 11 support agents this way](https://thesofttrainer.com/case-studies/european-tech-company-assessment). Tension reduction was one of four competencies. A common mistake was repeating a question the customer had already left unanswered.
 
 ## What to do tomorrow
 

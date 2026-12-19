@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/practice-does-not-move-the-level
 
-Ruslan Kovalenko | Published: 2026-11-15 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2026-11-15 | Updated: 2026-12-19
 
 Keep training and measurement apart. Practice builds the skill, and only a new assessment without hints can show that the skill changed.
 
@@ -43,7 +43,7 @@ The whole team gets one scenario type and one scale. It takes about ten minutes 
 
 **A development simulation** has hints and ends with one next step. People can run it as many times as they want. It builds the skill and adds evidence, but it never moves the level. If practice moved the level, every level would only go up.
 
-The [ROI Methodology](https://roiinstitute.net/roi-methodology/) makes a similar split. Level 2 measures learning: knowledge and skill in the program. Level 3 measures application: what the person does at work. Practice lives at level 2. An assessment without hints is the nearest proxy for level 3 that you can run every quarter.
+The [ROI Methodology](https://roiinstitute.net/roi-methodology/) separates learning from application. A simulation without hints shows skill at Level 2. To check Level 3, observe the same action on the job. For example, did the agent confirm the next step with a real customer?
 
 ## The 90-day cycle: assess, practice, assess again
 
@@ -59,7 +59,7 @@ A new scenario matters. If people meet the same character again, the assessment 
 
 Each competency shows three things: the level, the change since the last assessment and the next step. The change has only three values: one step up, one step down or no change.
 
-Put this change next to a business metric to get the [ROI of leadership development](https://thesofttrainer.com/blog/leadership-development-roi). To convert it to money, use the [training ROI calculator](https://thesofttrainer.com/blog/training-roi-calculator).
+To estimate the [ROI of leadership development](https://thesofttrainer.com/blog/leadership-development-roi), check the business result and account for other factors that could explain it. Enter the estimated benefit and costs in the [training ROI calculator](https://thesofttrainer.com/blog/training-roi-calculator).
 
 - A level with evidence from the conversation, not an opinion.
 - One next step for each competency, not a list of ten tips.

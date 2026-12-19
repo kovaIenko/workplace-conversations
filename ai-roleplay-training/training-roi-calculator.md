@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/training-roi-calculator
 
-Ruslan Kovalenko | Published: 2026-11-19 | Updated: 2026-12-13
+Ruslan Kovalenko | Published: 2026-11-19 | Updated: 2026-12-19
 
 Training ROI is the monetary benefit that the training caused, minus the full cost, divided by the full cost. This calculator gives 15 lines to fill in, a worked example and the break-even point.
 
@@ -79,15 +79,15 @@ The [ROI Institute](https://roiinstitute.net/roi-methodology/) calculates ROI in
 
 Video: [Measuring Impact For Your L&D Initiatives with Jack Phillips](https://www.youtube.com/watch?v=UX-ega0BJd0)
 
-## Each Kirkpatrick level feeds a different line of the calculator
+## How Kirkpatrick levels inform a training ROI estimate
 
-The ROI Institute counts ROI as Level 5, on top of four levels that follow [the Kirkpatrick model](https://thesofttrainer.com/blog/kirkpatrick-model-levels). The calculator takes its inputs from Levels 3 and 4.
+The ROI Institute counts ROI as Level 5, on top of four levels that follow [the Kirkpatrick model](https://thesofttrainer.com/blog/kirkpatrick-model-levels). Level 4 supplies the business metric.
 
 | Level | Question | Line of the calculator |
 | --- | --- | --- |
 | 1. Reaction | Did people like the training? | None: a high score does not show a change |
-| 2. Learning | Can people do it in a test? | None directly: a before-and-after assessment shows that the skill grew |
-| 3. Behaviour | Do people do it at work? | Line 11: evidence that the change came from the training |
+| 2. Learning | Can people do it in a test? | No direct input. Compare skill before and after training. |
+| 3. Behaviour | Do people do it at work? | No direct input. Workplace evidence helps interpret the result. |
 | 4. Results | Did the business metric move? | Lines 7, 8 and 10 |
 | 5. ROI | Did the benefit exceed the cost? | Lines 13 and 14 |
 
@@ -111,7 +111,7 @@ We agree with the start: lines 7 and 8 work only if the metric was agreed before
 
 In SoftTrainer, each person talks by voice to an AI character in a situation from real work. In one public scenario, a manager tells Daniel Mercer, a senior engineer, that his peer got the promotion. The report gives a level for each competency, and a new assessment after 90 days shows the change.
 
-This change is skill evidence for line 11, and a signal from work, such as a review of real calls, adds Level 3. The price for line 5 and the pilot terms are on the [plans and pilot page](https://thesofttrainer.com/pricing).
+Real calls show application at Level 3. Estimate the share attributable to training separately in line 11. A simulation score cannot supply it. See [pilot pricing](https://thesofttrainer.com/pricing) for line 5.
 
 ## What to do this week
 

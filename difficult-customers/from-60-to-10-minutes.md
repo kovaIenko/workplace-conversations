@@ -2,18 +2,18 @@
 
 Source: https://thesofttrainer.com/blog/from-60-to-10-minutes
 
-Ruslan Kovalenko | Published: 2026-11-15 | Updated: 2026-11-19
+Ruslan Kovalenko | Published: 2026-11-15 | Updated: 2026-12-19
 
 A European IoT security company cut the assessment of one support agent from about 60 minutes to 10. Its managers also saw, for the first time, the skill gaps of the whole team on one scale.
 
 ## In short
 
-- **Assessment time fell from about 60 to 10 minutes for each agent.** 11 support agents had one voice conversation with an AI customer.
-- **[89% of the agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) had critical gaps that manual review did not show.**
+- **Assessment time fell from about 60 to 10 minutes for each agent.** 11 support agents took part in the pilot.
+- **[10 of 11 agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) chose at least one incorrect answer on their first attempts.**
 - **One scenario and one scale made the results comparable,** with no change to the 24/7 shifts.
 - **L&D trained three gaps, not a general course:** paraphrasing, response structure and trust.
 
-Manual quality review of a support team is slow, and it depends on the reviewer. In this pilot, 11 agents each had a 10-minute voice conversation with an AI customer. Every agent got a level for four competencies on the same scale. The company name is anonymised.
+Manual quality review of a support team is slow, and it depends on the reviewer. In this pilot, 11 agents each completed a 10-minute assessment. Every agent got a level for four competencies on the same scale. The company name is anonymised.
 
 ## Manual review took an hour and depended on the reviewer
 
@@ -31,7 +31,7 @@ This pattern is common. In our [interviews with 130+ HR and L&D leaders](https:/
 
 ## The pilot used one scenario and one scale, with no change to the shifts
 
-Every agent got the same scenarios and the same competency framework, so the results were comparable. Each agent talked by voice to an AI customer in situations from real support work:
+Every agent got the same scenarios and the same competency framework, so the results were comparable. Agents chose responses to situations from real support work:
 
 - An angry customer who wants a fast answer.
 - A technical complaint with missing details.
@@ -46,14 +46,14 @@ The simulations measured four competencies:
 - **Clarity and politeness**: is the answer clear and respectful?
 - **Support and trust**: does the customer feel heard?
 
-## The result: 10 minutes per person and gaps that manual review did not show
+## What the first attempts revealed in 10 minutes per person
 
-The pilot cut the assessment time for each person and found gaps that the manual review missed. The whole team was assessed in the time that two manual evaluations took before.
+The whole team was assessed in the time that two manual evaluations took before. The answers also showed which situations to practise.
 
 - Assessment time went from about 60 to 10 minutes for each person.
-- [89% of the agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) had critical skill gaps that the manual review did not show.
+- In the [pilot](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 10 of 11 agents made at least one error. We counted each person once, using the first attempt at each scenario.
 
-The last number matters more than the first. A faster review saves time. A review that shows a gap in almost every agent changes the training plan.
+The count tells us how many people made an error. To choose a skill to practise, managers needed to see the answers. One common mistake was repeating a question word for word when the customer had not answered it.
 
 Managers got one view of the gaps: by competency, by person and by pattern. They saw not only who needed help, but exactly where.
 
@@ -61,7 +61,7 @@ Each level also had evidence: the moments of the conversation where the agent lo
 
 ## L&D trained three gaps, not a general course
 
-The data pointed to three skills that most agents lacked: paraphrasing the customer, structuring the answer and building trust. L&D built the training around these three skills, not around a general course on communication.
+The team chose three skills to practise: paraphrasing the customer, structuring the answer and building trust. L&D built the training around these three skills, not around a general course on communication.
 
 Tension reduction is a skill on its own, and it starts in the first seconds: [how to talk to an angry customer](https://thesofttrainer.com/blog/angry-customer-conversation). Trust is tested hardest when a [customer asks for a manager](https://thesofttrainer.com/blog/customer-asks-for-manager).
 
@@ -99,7 +99,7 @@ Four: problem solving, tension reduction, clarity and politeness, and support an
 
 ### What did the company do with the results?
 
-L&D built the training around three gaps that most agents had: paraphrasing, response structure and trust-building. It chose these gaps instead of a general course on communication.
+L&D built the training around three skills: paraphrasing, response structure and trust-building. It chose these gaps instead of a general course on communication.
 
 ## Sources
 

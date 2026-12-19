@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/customer-asks-for-manager
 
-Kristina Rohovynska | Published: 2026-11-21 | Updated: 2026-12-12
+Kristina Rohovynska | Published: 2026-11-21 | Updated: 2026-12-19
 
 Do not defend the rules and do not transfer at once. Repeat what the customer wants, say what you can do now, and if a manager must join, hand over the facts so the customer does not tell the story again.
 
@@ -99,7 +99,7 @@ The route to a person who decides must be easy, and Twilio is right about that. 
 
 ## For the team lead: check how agents handle the request
 
-You will rarely hear this moment in a random sample of calls. In a pilot, a European IoT security company assessed [11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in realistic conversations with an AI customer. 89% of them had critical skill gaps that manual review had not shown.
+A random sample can miss an escalation. A European IoT security company tested [11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in simulated customer conversations. Agents often chose to repeat a question word for word when a customer did not answer.
 
 Support and Trust was one of the four competencies scored. It covers exactly this moment: the customer doubts that the agent can help.
 

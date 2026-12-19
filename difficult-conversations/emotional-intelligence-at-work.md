@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/emotional-intelligence-at-work
 
-Ruslan Kovalenko | Published: 2026-12-08
+Ruslan Kovalenko | Published: 2026-12-08 | Updated: 2026-12-19
 
 Emotional intelligence is the ability to notice, understand and manage emotions in yourself and in other people. At work it shows in four parts: self-awareness, self-management, social awareness and relationship management. You see each part in what a person says in a hard talk.
 
@@ -69,7 +69,7 @@ Empathy is one part of social awareness; [active listening](https://thesofttrain
 
 In SoftTrainer, a person talks by voice to an AI character who reacts to the tone and the words. In one public scenario, Emma Clarke, a bakery owner, was charged twice and waited 22 minutes; the person must reduce the tension, be honest about timing and agree clear next steps.
 
-The report scores competencies such as Tension Reduction and Support & Trust, with lines of the talk as evidence. In a [case with a European IoT security company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 89% of the 11 assessed support agents had critical skill gaps that manual review did not show. The [methodology](https://thesofttrainer.com/methodology) repeats the assessment after 90 days on the same scale.
+The report scores competencies such as Tension Reduction and Support & Trust, with lines of the talk as evidence. In a [case with a European IoT security company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 10 of 11 support agents made at least one error on their first attempts. The [methodology](https://thesofttrainer.com/methodology) repeats the assessment after 90 days on the same scale.
 
 ## Name the emotion before you answer
 

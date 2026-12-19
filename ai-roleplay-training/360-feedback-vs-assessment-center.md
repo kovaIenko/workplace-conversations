@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/360-feedback-vs-assessment-center
 
-Ruslan Kovalenko | Published: 2026-12-01
+Ruslan Kovalenko | Published: 2026-12-01 | Updated: 2026-12-19
 
 In 360 feedback vs assessment center, use 360 feedback to learn how colleagues experience a person over months, an assessment center for a few high-stakes decisions, and an AI simulation to measure one conversation skill for a whole team, again and again. The three methods answer different questions, and each one has a real blind spot.
 
@@ -66,7 +66,7 @@ An AI simulation wins when you need the same measure for many people and want to
 
 *Data: [our case study](https://thesofttrainer.com/case-studies/european-tech-company-assessment): about 60 minutes of manual review against 10 minutes of simulation for each agent.*
 
-In our [case study with a European tech company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 11 support agents did voice simulations. Assessment time fell from about 60 minutes to 10 minutes for each person, and 89% of the agents had critical skill gaps that manual review did not show.
+In our [case study with a European tech company](https://thesofttrainer.com/case-studies/european-tech-company-assessment), assessment time for 11 support agents fell from about 60 to 10 minutes per person. A common mistake was repeating an unanswered question word for word.
 
 The limit is real. A simulation scores one scene that the company chose; it does not replace the view of colleagues, and it does not record or analyse real calls.
 

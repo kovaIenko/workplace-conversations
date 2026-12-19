@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/double-charge-customer
 
-Kristina Rohovynska | Published: 2026-12-10
+Kristina Rohovynska | Published: 2026-12-10 | Updated: 2026-12-19
 
 A bakery owner was charged twice for one invoice and waited 22 minutes for support. The move that changes the call: ask what the charge broke, check before you promise, and give only a time that you can keep.
 
@@ -61,7 +61,7 @@ Version 2 starts with the same first line from Emma. The agent lets her finish, 
 
 ## The 3 moves that made the difference
 
-Three moves separate the two versions. Each one is [a behaviour that you can hear on a call](https://thesofttrainer.com/blog/customer-service-skills), so you can score it. In our [case study of 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 89% had critical skill gaps that manual review did not show.
+The versions differ in three [behaviours you can hear on a call](https://thesofttrainer.com/blog/customer-service-skills), so you can score each one. In our [case study of 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment), agents often repeated an unanswered question verbatim.
 
 1. **Ask what the charge broke (turn 2).** Version 1 learned about the payroll only in turn 5.
 2. **Check before you promise (turns 4 and 6).** In version 1 the time was a guess about an unchecked line. In version 2 it comes after the fact.

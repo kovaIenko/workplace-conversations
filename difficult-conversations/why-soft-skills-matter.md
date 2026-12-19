@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/why-soft-skills-matter
 
-Ruslan Kovalenko | Published: 2024-01-15 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2024-01-15 | Updated: 2026-12-19
 
 In tech, code is rarely the only bottleneck. A harsh code review, a badly handled promotion talk and one angry customer call cost more than most bugs, and teams can train for all three.
 
@@ -52,7 +52,7 @@ We wrote a separate guide to this talk: [how to tell your strongest engineer “
 
 ## Conversation 3: an angry customer and a tired support agent
 
-A support team handles angry customers under pressure, often at night. In one [support team pilot](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 89% of the agents had critical skill gaps that a manual review did not show. The gaps were concrete: paraphrasing, the structure of the answer and building trust.
+A support team handles angry customers under pressure, often at night. In one [support team pilot](https://thesofttrainer.com/case-studies/european-tech-company-assessment), agents often chose to repeat a question word for word when a customer did not answer. The training plan covered paraphrasing, response structure and trust.
 
 An agent who first paraphrases the complaint shows the customer that someone listened. What the skill sounds like: [tension reduction in practice](https://thesofttrainer.com/blog/de-escalation-skill).
 

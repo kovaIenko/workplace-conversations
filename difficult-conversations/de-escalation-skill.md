@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/de-escalation-skill
 
-Ruslan Kovalenko | Published: 2026-11-17 | Updated: 2026-12-02
+Ruslan Kovalenko | Published: 2026-11-17 | Updated: 2026-12-19
 
 De-escalation is a small set of moves that you can hear in a conversation, so it can be measured and trained. What it sounds like, what the research says, and what we saw when a support team was assessed on it.
 
@@ -76,7 +76,7 @@ Between two assessments, people practise on development simulations, and each ru
 **Case study · customer support**
 
 - **10 min** to assess one person instead of about 60
-- **89%** of agents had critical skill gaps that manual review had not shown
+- **10/11** agents made at least one error on their first attempts
 - **11** agents assessed in the pilot
 
 [Read the full case study](https://thesofttrainer.com/case-studies/european-tech-company-assessment)

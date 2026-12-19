@@ -1,21 +1,21 @@
-# Kirkpatrick model: the four levels and where it breaks for soft skills
+# Kirkpatrick model for soft skills with a workplace observation sheet
 
 Source: https://thesofttrainer.com/blog/kirkpatrick-model-levels
 
-Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-12-19
 
-The Kirkpatrick model evaluates training on four levels: reaction, learning, behavior and results. Most teams stop after the first two, and for a soft skill the hard part is Level 3.
+The Kirkpatrick model evaluates training through reaction, learning, behavior and results. A role play shows a skill at Level 2. Level 3 needs evidence from the job.
 
 ## In short
 
-- **Four levels.** Reaction, learning, behavior and results. Each level answers a different question about the same training.
-- **Most teams stop at Level 2.** In an ATD survey, about half measured behavior and fewer measured business results.
-- **A soft skill breaks Level 2.** A quiz shows what a person knows about feedback. It does not show how the person gives it.
-- **Measure the conversation.** The same scenario and the same scale before and after the training give you Level 3.
+- **Track one action twice.** Use the observation sheet to check whether a manager agrees on a next step with an owner and a date at work.
+- **Four levels.** Reaction, learning, behavior and results each answer a different question about training.
+- **Level 2 measures learning.** A quiz tests knowledge. A role play can show how a manager uses that knowledge during an exercise.
+- **Level 3 measures behavior at work.** A repeat simulation still measures skill in an exercise. Check real conversations for evidence of transfer.
 
 A head of L&D reports to the CEO after a leadership programme: a high score on the survey, and almost everyone completed the course. The CEO asks one question: "Do our managers talk to their people differently now?" The report has no answer.
 
-The Kirkpatrick model exists for that question. This article explains the four levels and shows where they fail for communication skills. It is part of our [guide to AI roleplay for soft skills training](https://thesofttrainer.com/blog/ai-roleplay-training).
+To answer it, separate the skill a manager shows in training from what happens in a real meeting. The [guide to AI roleplay for soft skills training](https://thesofttrainer.com/blog/ai-roleplay-training) explains how to test the skill.
 
 ## The Kirkpatrick model has four levels of evaluation
 
@@ -24,8 +24,8 @@ The Kirkpatrick model is a way to evaluate training on four levels: reaction, le
 | Level | Question | Usual tool | For a soft skill |
 | --- | --- | --- | --- |
 | 1. Reaction | Did people find the training relevant? | Survey after the session | The same survey works |
-| 2. Learning | Did people get the knowledge and the skill? | Quiz, test | A quiz shows knowledge only. The skill needs a conversation |
-| 3. Behavior | Do people act differently at work? | Follow-up survey, observation | A scored conversation in the same scenario, before and after |
+| 2. Learning | Can the manager use the skill in an exercise? | Role play | Agree on a follow-up date with an AI colleague |
+| 3. Behavior | Does the manager use it at work? | Workplace observation | Look for a follow-up date agreed with a real colleague |
 | 4. Results | Did the business number move? | Sales, retention, complaints | The same numbers, compared with the levels of the team |
 
 Kirkpatrick Partners advise planning from the top: start with Level 4 and the reason for the programme, then go down. ==Decide what result you want before you choose the training.==
@@ -38,9 +38,9 @@ Instructional designer [Devlin Peck](https://www.youtube.com/watch?v=7ThFfgocqrc
 
 Video: [The Kirkpatrick Model of Training Evaluation](https://www.youtube.com/watch?v=7ThFfgocqrc)
 
-## Most teams stop at Level 2
+## Fewer teams check behavior at work
 
-Most organizations measure reaction and learning, and far fewer measure behavior and results. In a [survey of 779 talent development professionals by ATD](https://www.td.org/content/atd-blog/l-ds-struggle-with-learning-evaluation) in 2019, about eight in ten organizations used Levels 1 and 2. Only 54% measured Level 3, 38% measured Level 4, and 16% measured Level 5, the financial return.
+In a [2019 ATD survey of 779 talent development professionals](https://www.td.org/content/atd-blog/l-ds-struggle-with-learning-evaluation), about eight in ten organizations used Levels 1 and 2. Fewer measured behavior (54%) or business results (38%). The survey also covered ROI (16%), which the [ROI Institute](https://roiinstitute.net/roi-methodology/) calls Level 5 in its own framework.
 
 ![Bar chart: 54% of organizations measure Level 3 behavior, 38% measure Level 4 results, 16% measure Level 5 ROI](https://thesofttrainer.com/blog/kirkpatrick-model-levels/levels-used-en.webp)
 
@@ -48,9 +48,9 @@ Most organizations measure reaction and learning, and far fewer measure behavior
 
 Teams skip Levels 3 and 4 for a practical reason. In the same [ATD survey](https://www.td.org/content/atd-blog/l-ds-struggle-with-learning-evaluation), 41% of respondents said that the top barrier was to isolate the effect of a programme on results. Our own research shows the same wall. In [130+ interviews with HR and L&D leaders](https://thesofttrainer.com/blog/what-130-hr-leaders-told-us) from October 2024 to March 2026, about 25% said that they cannot measure the ROI of training.
 
-## For a soft skill, the model breaks between Level 2 and Level 3
+## Level 2 tests a skill and Level 3 checks its use at work
 
-A test can show that a manager knows the steps of a feedback conversation. It cannot show that the manager stays calm when the employee disagrees. For a soft skill, ==knowledge and behavior are two different measurements,== and most Level 2 tools measure only the first.
+[Kirkpatrick Partners](https://www.kirkpatrickpartners.com/the-kirkpatrick-model/) lists role plays as a way to assess learning at Level 2. A manager can handle disagreement in a simulation and still avoid it in a team meeting. ==The setting determines what the evidence can show.==
 
 [Will Thalheimer](https://www.huthwaiteinternational.com/blog/will-thalheimer), a learning researcher and the author of the LTEM evaluation model, names this as the main weakness of the four levels. Level 2 holds everything from the recall of facts to real skill.
 
@@ -70,13 +70,21 @@ Thalheimer argues that the four levels send L&D teams the wrong way, and he offe
 
 We agree about the survey and we keep the four levels. Executives know them, and the four questions are the right questions. What must change is the tool for Levels 2 and 3. Thalheimer himself says in the interview that the model has good points: it reminds L&D about behavior change and results.
 
-## How SoftTrainer measures Level 2 and Level 3 for a conversation skill
+## SoftTrainer shows what the manager can do in a simulation
 
 In SoftTrainer, each person talks by voice to an AI character in a situation from real work. In one public scenario the manager tells Daniel Mercer, a senior engineer, that his peer got the promotion. The manager must say the decision plainly, own what was promised and agree a path.
 
-The report gives a level for each competency, with evidence from the conversation. The whole team gets one scenario and one scale, and one assessment takes ten minutes for each person. After 90 days the team does a new assessment, and each competency shows one step up, one step down or no change. That change is your Level 3 number.
+The report links each competency score to the conversation. A new assessment on the same scale shows how the manager performed in another simulation at Level 2. [Our methodology](https://thesofttrainer.com/methodology) explains why [practice between assessments does not move the score](https://thesofttrainer.com/blog/practice-does-not-move-the-level).
 
-Kirkpatrick Partners warn that the check of behavior must start earlier than 90 days after the training. The practice runs between the two assessments do this work: each run ends with one next step. [Our methodology](https://thesofttrainer.com/methodology) describes the cycle, and one rule matters here: [practice between assessments does not move the level](https://thesofttrainer.com/blog/practice-does-not-move-the-level).
+## Check a real conversation on day 30
+
+The [CDC guide to training evaluation](https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html) recommends checking transfer once people have had a chance to use the skill at work. Day 30 is an example. For a rare task, wait for the next opportunity.
+
+Before training, agree on one behavior to observe in a real development meeting. Does the manager confirm an action, its owner and a date with the employee? Use the same rule before training and at follow-up.
+
+In this example, the manager left the first meeting without a deadline. On day 30, the employee agreed to send a project outline by Friday. That meeting meets all three criteria. One observation cannot establish a lasting change or its cause.
+
+Download the [Level 3 workplace observation sheet (CSV)](https://thesofttrainer.com/resources/kirkpatrick-level-3-observation.csv). Replace the sample rows with anonymous notes. Record “No opportunity” separately from “No” when a meeting does not take place.
 
 ## What to do tomorrow
 
@@ -100,12 +108,14 @@ Yes, as a set of four questions. Critics such as Will Thalheimer show that surve
 
 ### How do you measure Level 3 for communication skills?
 
-Give each person the same realistic conversation before the training. Check behavior in the first weeks after it, as Kirkpatrick Partners advise, and repeat the full assessment after about 90 days. Score both assessments with one scale. The change in the level of each competency is the behavior result.
+Choose one observable action. Use the same criteria in comparable workplace conversations before and after training. If the employee had no opportunity to apply the skill, schedule another check.
 
 ## Sources
 
 - [Devlin Peck: The Kirkpatrick Model of Training Evaluation (YouTube, 28 December 2020)](https://www.youtube.com/watch?v=7ThFfgocqrc)
 - [Kirkpatrick Partners: What is the Kirkpatrick Model?](https://www.kirkpatrickpartners.com/the-kirkpatrick-model/)
+- [ROI Institute: ROI Methodology](https://roiinstitute.net/roi-methodology/)
+- [CDC: Evaluate Training, Measuring Effectiveness](https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html)
 - [Shauna Robinson: L&D’s Struggle With Learning Evaluation (ATD, 6 December 2019)](https://www.td.org/content/atd-blog/l-ds-struggle-with-learning-evaluation)
 - [Robin Hoyle: Learning-Transfer Evaluation Model with Will Thalheimer (Huthwaite International, 6 June 2023)](https://www.huthwaiteinternational.com/blog/will-thalheimer)
 - [Станіслав Омельченко: «А давайте проведемо навчання...» (HURMA, 7 травня 2021)](https://hurma.work/blog/05-2021-a-davajte-provedemo-navchannya/)

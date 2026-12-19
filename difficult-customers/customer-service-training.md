@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/customer-service-training
 
-Kristina Rohovynska | Published: 2026-12-18
+Kristina Rohovynska | Published: 2026-12-18 | Updated: 2026-12-19
 
 Choose customer service training by three things: it uses scenarios from your own calls, agents practise aloud, and the provider measures each agent before and after. A programme without these gives a good day and no proof.
 
@@ -92,7 +92,7 @@ We agree with both. If agents lack product knowledge, tools or authority to solv
 
 ## How SoftTrainer answers three of these questions
 
-In SoftTrainer, each agent talks by voice to an AI customer in a situation from real work, with one scenario and one scale for the team. A European IoT security company [assessed 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in about 10 minutes per person instead of 60, and 89% had critical skill gaps that manual review did not show.
+In SoftTrainer, each agent talks by voice to an AI customer in a situation from real work, with one scenario and one scale for the team. A European IoT security company [assessed 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in about 10 minutes per person instead of 60. A common mistake was repeating an unanswered question word for word.
 
 The assessment was asynchronous, so the 24/7 shifts did not stop. We are GDPR compliant, aligned with the EU AI Act and do not train AI on customer data: see the [methodology](https://thesofttrainer.com/methodology), the [pricing page](https://thesofttrainer.com/pricing) and [AI roleplay training](https://thesofttrainer.com/blog/ai-roleplay-training). A limit: an AI customer does not replace product training or a coach who listens to real calls.
 

@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/sales-training-approaches
 
-Kristina Rohovynska | Published: 2026-12-04
+Kristina Rohovynska | Published: 2026-12-04 | Updated: 2026-12-19
 
 Use a live trainer for a new sales method and call reviews for real deals. Use role play for one objection and an AI simulation to practise and measure the same call for every rep. No single approach does all four jobs.
 
@@ -43,7 +43,7 @@ The trainer loses after the workshop. In [130+ interviews with HR and L&D leader
 
 A manager who listens to a real call and gives feedback trains on the real buyer and the real product. Nothing is more relevant, and the cost is only the manager’s time.
 
-The limit: the review comes after the call, so the moment of that call is gone, and only the next step can change. The score depends on one manager, and two managers rate the same call differently. In [our case study](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 89% of the assessed support agents had critical skill gaps that manual review did not show.
+The limit: the review comes after the call, so the moment of that call is gone, and only the next step can change. The score depends on one manager, and two managers rate the same call differently. In [our case study](https://thesofttrainer.com/case-studies/european-tech-company-assessment), 10 of 11 support agents made at least one error on their first attempts.
 
 ## Role play: best for one objection
 

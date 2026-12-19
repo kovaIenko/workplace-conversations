@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/de-escalation-training
 
-Kristina Rohovynska | Published: 2026-11-24 | Updated: 2026-12-12
+Kristina Rohovynska | Published: 2026-11-24 | Updated: 2026-12-19
 
 De-escalation training for a support team has five steps: set a standard, collect real cases, measure a baseline, practice with pushback and measure again. A one-day workshop covers only a part of step one.
 
@@ -70,7 +70,7 @@ AI can tag the calls of week 1 if a person checks it. [Jonathan Sharp](https://w
 
 The baseline and the new check use the same scenario and the same scale. Then the difference between them is the result of the training. A random sample of calls does not work for this: angry calls are rare in a sample, and each one is different.
 
-One team did the baseline this way. In a pilot, a European IoT security company [assessed 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in realistic conversations with an AI customer. 89% of the agents had critical skill gaps that manual review did not show. After the pilot, L&D targeted paraphrasing, response structure and trust-building.
+To establish a baseline, a European IoT security company [assessed 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in simulated customer conversations. Agents often chose to repeat a question word for word when a customer did not answer. After the pilot, L&D targeted paraphrasing, response structure and trust-building.
 
 This costs little time. The assessment took about 10 minutes for each agent, and the manual review took about 60 minutes before: [how the team went from 60 to 10 minutes per person](https://thesofttrainer.com/blog/from-60-to-10-minutes).
 

@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/customer-service-skills
 
-Kristina Rohovynska | Published: 2026-12-10
+Kristina Rohovynska | Published: 2026-12-10 | Updated: 2026-12-19
 
 Customer service skills are the listening, wording and decisions that turn an upset contact into a solved one. Eight skills cover a call from the first word to the next step, and each one has a phrase that you can hear and score.
 
@@ -11,7 +11,7 @@ Customer service skills are the listening, wording and decisions that turn an up
 - **People still ask for a person.** At a Ukrainian CRM company, customers who got a correct AI answer asked for an agent 59 times in two months.
 - **Eight skills in four groups.** Listening, naming the emotion, paraphrase, structure, honest timing, questions, product knowledge and ownership.
 - **Each skill has a phrase.** You can hear it on a call, so you can score it.
-- **Measure before you train.** In one support pilot, 89% of the agents had critical gaps that manual review did not show.
+- **Measure before you train.** In one support pilot, agents often repeated an unanswered question word for word.
 
 A customer asks the support chatbot of a CRM company how to set up a feature. The bot gives a correct answer. The customer still asks for a person, the agent sends almost the same answer with a few words of their own, and the customer writes "Great" and goes back to work.
 
@@ -63,7 +63,7 @@ The team changed the rule. When an agent needs time to check a problem, the agen
 A list of skills helps only when you know which ones your team lacks. In a pilot, a European IoT security company [assessed 11 support agents](https://thesofttrainer.com/case-studies/european-tech-company-assessment) in voice conversations with an AI customer. The numbers are below.
 
 - **11** support agents assessed
-- **89%** had critical gaps that manual review did not show
+- **10/11** agents made at least one error on their first attempts
 - **10 min** per agent, down from about 60
 
 Source: [our case study of a European IoT security company](https://thesofttrainer.com/case-studies/european-tech-company-assessment)
@@ -78,7 +78,7 @@ Help Scout argues that a good support hire brings qualities that training cannot
 >
 > - Help Scout, 21 Key Customer Service Skills, [Source](https://www.helpscout.com/blog/customer-service-skills)
 
-Our answer: the 8 skills of the table are behaviours, and a behaviour can be heard, scored and practised. The [case above](https://thesofttrainer.com/case-studies/european-tech-company-assessment) found gaps in 89% of a working team, so the hiring filter alone did not close them. ==Hire for character, then measure and train the behaviours.==
+Our answer: the 8 skills of the table are behaviours, and a behaviour can be heard, scored and practised. The [case above](https://thesofttrainer.com/case-studies/european-tech-company-assessment) shows a skill to practise after hiring. When a customer does not answer, try asking the question in different words. ==Hire for character, then measure and train the behaviours.==
 
 ## Customer service skills and near models
 

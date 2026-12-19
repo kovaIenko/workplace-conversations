@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/two-employees-conflict-conversation
 
-Ruslan Kovalenko | Published: 2026-11-17 | Updated: 2026-12-12
+Ruslan Kovalenko | Published: 2026-11-17 | Updated: 2026-12-19
 
 When two employees fall out, start with a private conversation with each of them. A joint meeting comes later, and sometimes you do not need it. Here are five steps and the first sentence for tomorrow.
 
@@ -108,6 +108,8 @@ Pick one pair on your team where you see tension. Write down three things you sa
 Open each one with: "Since last week, I see escalated tickets moving between you two with one-line notes. I want to understand how this looks from your side. I am not here to decide who is right."
 
 For the phrases that keep such a talk calm, such as disagreeing with respect, see [12 soft skills examples with a weak and a strong phrase](https://thesofttrainer.com/blog/soft-skills-examples).
+
+To rehearse the first private meeting, [talk to Daniel about a promotion that went to a teammate](https://thesofttrainer.com/try?sim=14851). Ask what the decision means to him before you explain it.
 
 ## Questions and answers
 
