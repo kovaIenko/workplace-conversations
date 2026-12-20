@@ -106,6 +106,8 @@ Send the list to each provider before the call. Compare the written answers side
 
 The trainers you prepare will run practice inside a programme. Choose its format first: [4 models of blended learning](https://thesofttrainer.com/blog/blended-learning-models), and the cycle that each practice must close, [experiential learning in 4 stages](https://thesofttrainer.com/blog/experiential-learning-cycle).
 
+A trainer programme is one route; coaching is another. Our comparison of [BetterUp coaching and 4 alternatives](https://thesofttrainer.com/blog/betterup-coaching-alternatives) shows what each one measures.
+
 ## Questions and answers
 
 ### What is train the trainer?

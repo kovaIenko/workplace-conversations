@@ -108,6 +108,8 @@ SoftTrainer покриває вимірювання в програмі train th
 
 Тренери, яких ви готуєте, вестимуть практику всередині програми. Спершу оберіть її формат: [4 моделі змішаного навчання](https://thesofttrainer.com/ua/blog/blended-learning-models), і цикл, який має закрити кожна практика, - [навчання через досвід за 4 етапами](https://thesofttrainer.com/ua/blog/experiential-learning-cycle).
 
+Програма для тренерів - один шлях, коучинг - інший. Наше порівняння [коучингу BetterUp і 4 альтернатив](https://thesofttrainer.com/ua/blog/betterup-coaching-alternatives) показує, що вимірює кожен.
+
 ## Питання і відповіді
 
 ### Що таке train the trainer?

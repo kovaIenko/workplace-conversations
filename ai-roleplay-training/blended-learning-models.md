@@ -96,6 +96,8 @@ Do not redesign the whole programme first. Take one module, pick one conversatio
 
 If the internal trainers of the workshop part rate people differently, fix that before the test: [how to choose a train-the-trainer programme](https://thesofttrainer.com/blog/train-the-trainer).
 
+Between live sessions, the manager keeps the practice going in a weekly talk with each person. Our [15 one on one meeting questions](https://thesofttrainer.com/blog/one-on-one-meeting) give that talk a fixed order.
+
 ## Questions and answers
 
 ### What is blended learning in a company?

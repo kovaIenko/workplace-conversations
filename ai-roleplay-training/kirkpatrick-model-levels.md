@@ -92,6 +92,8 @@ Take one programme that you plan for the next quarter. Write one sentence for ea
 
 If you cannot name the behavior, do not buy the training yet. For the money side, use the [training ROI calculator and its formula](https://thesofttrainer.com/blog/training-roi-calculator).
 
+Behaviour change at level 3 often starts in the weekly talk between a manager and one person. For the questions of that talk, take our [15 one on one meeting questions](https://thesofttrainer.com/blog/one-on-one-meeting).
+
 ## Questions and answers
 
 ### What are the four levels of the Kirkpatrick model?
