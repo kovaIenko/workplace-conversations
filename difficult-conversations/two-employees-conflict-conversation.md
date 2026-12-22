@@ -99,7 +99,7 @@ A [Gallagher survey](https://www.peoplemanagement.co.uk/article/1974111/nine-10-
 
 *Data: [Gallagher survey in People Management, 2026](https://www.peoplemanagement.co.uk/article/1974111/nine-10-employers-faced-workplace-disputes-survey-finds)*
 
-The same Acas study names a key barrier: managers lack the skills and confidence for informal resolution. In our [research](https://thesofttrainer.com/resources/hr-ld-leaders-challenges-report) with 130+ HR and L&D leaders, about 21% said that what people learn does not reach their work. A manager can know these five steps and still freeze when one agent raises their voice. Our [methodology](https://thesofttrainer.com/methodology) keeps practice and assessment as two steps.
+The same Acas study names a key barrier: managers lack the skills and confidence for informal resolution. In our [research](https://thesofttrainer.com/resources/hr-ld-leaders-challenges-report) with 130+ HR and L&D leaders, about 21% said that what people learn does not reach their work. A manager can know these five steps and still freeze when one agent raises their voice. Our [methodology](https://thesofttrainer.com/methodology) keeps [practice](https://thesofttrainer.com/blog/ai-roleplay-training) and assessment as two steps.
 
 ## What to do tomorrow
 

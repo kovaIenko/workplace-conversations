@@ -98,7 +98,7 @@ Both findings are true: give feedback soon and keep each phrase on one act. This
 
 ## How SoftTrainer trains constructive feedback
 
-In SoftTrainer, a manager says the phrase aloud to an AI employee who reacts as a real person can: with a defence, a new fact or silence. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the manager must credit her win and explain the risk in business terms.
+In SoftTrainer, a manager says the phrase aloud to [an AI employee who reacts as a real person can](https://thesofttrainer.com/blog/ai-roleplay-training): with a defence, a new fact or silence. In one public scenario, Naomi Rodriguez, a product manager, promised the CEO a Friday launch without the team, and the manager must credit her win and explain the risk in business terms.
 
 The report shows a level for each competency, with lines from the talk as evidence. You can [try a feedback conversation by voice](https://thesofttrainer.com/try) before the real one.
 

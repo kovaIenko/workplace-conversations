@@ -2,7 +2,7 @@
 
 Джерело: https://thesofttrainer.com/ua/blog/soft-skills-training
 
-Руслан Коваленко | Опубліковано: 2026-11-24 | Оновлено: 2026-12-12
+Руслан Коваленко | Опубліковано: 2026-11-24 | Оновлено: 2026-12-21
 
 Тренінг soft skills змінює поведінку, коли має п’ять частин. Оберіть одну навичку, прив’язану до показника бізнесу, і додайте стандарт, перший замір, повторювану практику і новий замір через 90 днів. Окремий воркшоп не має трьох останніх.
 
@@ -81,11 +81,23 @@ AI змінив найм, але людські навички не стали �
 >
 > - Анна Ляшенко, методистка курсів студії онлайн-освіти EdEra, DOU, [Джерело](https://dou.ua/lenta/columns/principles-of-corporate-training/)
 
+## Короткі повторні практики тримають навичку між двома замірами
+
+Плануйте практику як короткі спроби протягом кварталу, із заміром наприкінці. Приблизно 18% [наших 130+ інтерв’ю](https://doi.org/10.5281/zenodo.21791000) назвали короткі повторні практики.
+
+[Томас Кріцер](https://elearningindustry.com/did-the-training-work-how-to-measure-effectiveness-at-the-skill-level), співзасновник платформи Skypiom, пояснює цей строк в eLearning Industry у грудні 2026 року:
+
+> Навички не з’являються в день, коли закінчується курс. Людям потрібен час, щоб практикувати, а керівникам - щоб спостерігати.
+>
+> - Томас Кріцер, співзасновник і керуючий директор Skypiom, eLearning Industry (переклад з англійської), [Джерело](https://elearningindustry.com/did-the-training-work-how-to-measure-effectiveness-at-the-skill-level)
+
+Гроші потребують ще більше часу. За оглядом, який наводить [J-PAL](https://www.povertyactionlab.org/evidence-effect/soft-skills-strong-returns), тренінг soft skills для працівників і власників малого бізнесу в середньому окупався за 0-2 роки. Наша порада: оцінюйте поведінку після кварталу, а гроші - через рік. Один із коротких форматів - AI-рольова гра: [5 частин і одна тренувальна розмова](https://thesofttrainer.com/ua/blog/what-is-ai-role-play).
+
 ## Протилежна думка: доказів мало
 
 Найсильніше дослідження стосується не керівників, і скептик має право це сказати. [Дослідження MIT](https://mitsloan.mit.edu/ideas-made-to-matter/soft-skills-training-brings-substantial-returns-investment) вивчало швачок в Індії і програму на 12 місяців. Воно не доводить, що дводенний воркшоп для тімлідів в Україні дасть віддачу.
 
-Ми згодні з цим обмеженням і беремо з дослідження два вузькі висновки. Довга програма з практикою може окупитися, а контрольна група може це показати. Для вашої компанії доказом будуть ваш перший і ваш новий заміри. Метод для грошової частини описано у статті [як виміряти ROI розвитку лідерів](https://thesofttrainer.com/ua/blog/leadership-development-roi).
+Ми згодні з цим обмеженням і беремо з дослідження два вузькі висновки. Довга програма з практикою може окупитися, а контрольна група може це показати. Для вашої компанії доказом будуть ваш перший і ваш новий заміри.
 
 ## Як SoftTrainer проводить тренінг soft skills
 
@@ -126,10 +138,10 @@ AI змінив найм, але людські навички не стали �
 - [Simon Sinek: There's NO Such Thing as "Soft Skills" (YouTube, 26 February 2021)](https://www.youtube.com/watch?v=o9uzJ0LgvT0)
 - [MIT Sloan: Soft skills training brings substantial returns on investment (11 December 2017)](https://mitsloan.mit.edu/ideas-made-to-matter/soft-skills-training-brings-substantial-returns-investment)
 - [J-PAL: Soft skills training leads to success](https://www.povertyactionlab.org/evidence-effect/soft-skills-strong-returns)
-- [Angelo Biasi: Judgment Is the Job (Training Industry, 10 November 2026)](https://trainingindustry.com/articles/artificial-intelligence/judgment-is-the-job-why-decision-mastery-matters-in-the-ai-era/)
 - [Станіслав Омельченко: «А давайте проведемо навчання...» (HURMA, 7 травня 2021)](https://hurma.work/blog/05-2021-a-davajte-provedemo-navchannya/)
 - [Anna Liashenko: Корпоративне навчання, яке працює: три принципи (DOU, 4 травня 2021)](https://dou.ua/lenta/columns/principles-of-corporate-training/)
 - [Anna Babii: Як навчання приносить користь бізнесу. Досвід QS Games (DOU, 4 вересня 2024)](https://gamedev.dou.ua/blogs/how-training-benefits-business/)
 - [Lumina Foundation and Gallup: AI Is Changing Hiring, but Human Skills Still Valued Most (What Employers Value Study, 1 December 2026)](https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx)
 - [Happy Monday: Які навички вирішують долю початківців на співбесіді - дослідження (9 грудня 2026)](https://happymonday.ua/navychky-dlia-dzhuniv-gallup-i-lf)
 - [Kovalenko, R., & Rohovynska, K. (2026). The Soft Skills Measurement Gap. Zenodo](https://doi.org/10.5281/zenodo.21791000)
+- [Thomas Kritzer: Did The Training Work? How To Measure Effectiveness At The Skill Level (eLearning Industry, 14 December 2026)](https://elearningindustry.com/did-the-training-work-how-to-measure-effectiveness-at-the-skill-level)

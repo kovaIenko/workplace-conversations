@@ -99,7 +99,7 @@
 
 *Дані: [Опитування Gallagher, People Management, 2026](https://www.peoplemanagement.co.uk/article/1974111/nine-10-employers-faced-workplace-disputes-survey-finds)*
 
-У [нашому дослідженні](https://thesofttrainer.com/resources/doslidzhennia-vyklyky-hr-ld) з [130+ інтерв’ю з HR- і L&D-лідерами](https://thesofttrainer.com/ua/blog/what-130-hr-leaders-told-us) приблизно 21% сказали, що вивчене не доходить до поведінки на роботі. Коли двоє починають підвищувати голос, керівник легко повертається до «давайте як дорослі». Тому в [нашій методології](https://thesofttrainer.com/ua/methodology) практика і вимірювання - окремі кроки.
+У [нашому дослідженні](https://thesofttrainer.com/resources/doslidzhennia-vyklyky-hr-ld) з [130+ інтерв’ю з HR- і L&D-лідерами](https://thesofttrainer.com/ua/blog/what-130-hr-leaders-told-us) приблизно 21% сказали, що вивчене не доходить до поведінки на роботі. Коли двоє починають підвищувати голос, керівник легко повертається до «давайте як дорослі». Тому в [нашій методології](https://thesofttrainer.com/ua/methodology) [практика](https://thesofttrainer.com/ua/blog/ai-roleplay-training) і вимірювання - окремі кроки.
 
 ## Що зробити завтра
 

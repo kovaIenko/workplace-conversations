@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/grow-coaching-model
 
-Ruslan Kovalenko | Published: 2026-12-08
+Ruslan Kovalenko | Published: 2026-12-08 | Updated: 2026-12-22
 
 The GROW coaching model is a four-step structure for a coaching talk: Goal, Reality, Options and Will. A manager uses it in a 1:1 to help a person find their own plan.
 
@@ -117,7 +117,7 @@ The manager gives the answer at the Options step, before the person has listed t
 
 ## Sources
 
-- [Performance Consultants: A Complete Guide to the GROW Coaching Model (checked on 8 December 2026)](https://www.performanceconsultants.com/resources/the-grow-model/)
+- [Performance Consultants: A Complete Guide to the GROW Coaching Model (checked on 22 December 2026)](https://www.performanceconsultants.com/resources/the-grow-model/)
 - [Performance Consultants International: The GROW Model for Coaching - Origins and application - Sir John Whitmore (YouTube)](https://www.youtube.com/watch?v=f2M1GuhilR0)
 - [Wikipedia: GROW model (history of the name, criticism by Passmore and Cantore, 2012)](https://en.wikipedia.org/wiki/GROW_model)
 - [Theeboom, Beersma, van Vianen: Does coaching work? A meta-analysis on the effects of coaching on individual level outcomes in an organizational context (The Journal of Positive Psychology, 2014)](https://research.vu.nl/en/publications/does-coaching-work-a-meta-analysis-on-the-effects-of-coaching-on-/)

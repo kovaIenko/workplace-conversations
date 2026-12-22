@@ -98,6 +98,8 @@ One cycle of assessment, practice and a new assessment takes 90 days, so the sec
 
 Feedback after practice is rare at work: see the [employee feedback statistics with sample and date](https://thesofttrainer.com/blog/employee-feedback-statistics).
 
+A sales or support team can space its practice with a colleague, an actor or an AI character: [role play vs AI simulation, with the cost and limits of each](https://thesofttrainer.com/blog/role-play-or-ai-simulation).
+
 ## Questions and answers
 
 ### Is the forgetting curve a myth?
