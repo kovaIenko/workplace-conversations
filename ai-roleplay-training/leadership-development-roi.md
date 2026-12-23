@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/leadership-development-roi
 
-Ruslan Kovalenko | Published: 2024-01-10 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2024-01-10 | Updated: 2026-12-23
 
 You can measure the return of leadership training if you assess the skill before and after it on one scale. Then you put the change next to one business metric and the full cost.
 

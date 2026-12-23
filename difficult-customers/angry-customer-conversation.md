@@ -87,7 +87,7 @@ To make the first sentence a habit for the whole team, use a [step-by-step de-es
 
 ## How SoftTrainer trains the first 30 seconds
 
-In SoftTrainer, the agent talks by voice to an AI customer. In one public scenario the customer is Emma Clarke, a bakery owner whom the company charged twice and who waited 22 minutes. The agent says the opening sentence aloud and gives an honest time for the fix.
+In SoftTrainer, the agent [talks by voice to an AI customer](https://thesofttrainer.com/blog/ai-roleplay-training). In one public scenario the customer is Emma Clarke, a bakery owner whom the company charged twice and who waited 22 minutes. The agent says the opening sentence aloud and gives an honest time for the fix.
 
 The report scores de-escalation, honest timing and clear next steps, with the lines of the call as evidence. You can [try a conversation](https://thesofttrainer.com/try) with an AI customer and hear how your first sentence lands.
 

@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/kirkpatrick-model-levels
 
-Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-12-19
+Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-12-23
 
 The Kirkpatrick model evaluates training through reaction, learning, behavior and results. A role play shows a skill at Level 2. Level 3 needs evidence from the job.
 
@@ -80,6 +80,13 @@ The report links each competency score to the conversation. A new assessment on 
 
 The [CDC guide to training evaluation](https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html) recommends checking transfer once people have had a chance to use the skill at work. Day 30 is an example. For a rare task, wait for the next opportunity.
 
+In 2026, Vanessa Milara Alzate expanded the model to include the performance environment, as [Kirkpatrick Partners](https://www.kirkpatrickpartners.com/the-kirkpatrick-model/) describes. Level 3 now has three parts: the critical behaviors, the performance support and the performance environment. The same page warns that the check of behavior cannot start only 90 days after the training, because then it is too late to adjust the programme. Our way to apply the three parts to a soft skills programme:
+
+- **Critical behavior.** Name one action that you can see for each skill, as in the example below.
+- **Performance support.** Plan a manager check-in in the first two weeks and give a job aid with the phrase to try.
+- **Performance environment.** Make sure that at least one real meeting in the first month gives a chance to use the behavior.
+- **Timing.** Observe once in the first month, then again at the next real meeting of the same kind, with the same rule.
+
 Before training, agree on one behavior to observe in a real development meeting. Does the manager confirm an action, its owner and a date with the employee? Use the same rule before training and at follow-up.
 
 In this example, the manager left the first meeting without a deadline. On day 30, the employee agreed to send a project outline by Friday. That meeting meets all three criteria. One observation cannot establish a lasting change or its cause.
@@ -90,7 +97,7 @@ Download the [Level 3 workplace observation sheet (CSV)](https://thesofttrainer.
 
 Take one programme that you plan for the next quarter. Write one sentence for each level, starting with Level 4: the business number, the behavior that moves it, the skill behind the behavior, and the survey question about relevance.
 
-If you cannot name the behavior, do not buy the training yet. For the money side, use the [training ROI calculator and its formula](https://thesofttrainer.com/blog/training-roi-calculator).
+If you cannot name the behavior, do not buy the training yet. Three meta-analyses show when training does change behavior; read [why training does not change behavior](https://thesofttrainer.com/blog/training-does-not-change-behavior).
 
 Behaviour change at level 3 often starts in the weekly talk between a manager and one person. For the questions of that talk, take our [15 one on one meeting questions](https://thesofttrainer.com/blog/one-on-one-meeting).
 

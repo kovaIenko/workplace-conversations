@@ -59,7 +59,7 @@ A new scenario matters. If people meet the same character again, the assessment 
 
 Each competency shows three things: the level, the change since the last assessment and the next step. The change has only three values: one step up, one step down or no change.
 
-To estimate the [ROI of leadership development](https://thesofttrainer.com/blog/leadership-development-roi), check the business result and account for other factors that could explain it. Enter the estimated benefit and costs in the [training ROI calculator](https://thesofttrainer.com/blog/training-roi-calculator).
+To estimate the [ROI of leadership development](https://thesofttrainer.com/blog/leadership-development-roi), check the business result and account for other factors that could explain it. Why most programs never show a change at work at all: [the myth that training does not change behavior](https://thesofttrainer.com/blog/training-does-not-change-behavior).
 
 - A level with evidence from the conversation, not an opinion.
 - One next step for each competency, not a list of ten tips.
