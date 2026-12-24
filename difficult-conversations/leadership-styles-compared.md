@@ -58,7 +58,7 @@ These three styles change what the person wants to do. Each one has data behind 
 
 - **Transformational leadership gives a reason.** In [87 sources and 626 correlations](https://doi.org/10.1037/0021-9010.89.5.755), it had the strongest overall link to results (.44).
 - **Servant leadership removes obstacles.** A [meta-analysis of 85 studies with 16,803 people](https://business.uic.edu/academics-research/research-2/centers/ilead-institute-leadership-excellence-development/a-meta-analytic-review-of-servant-leadership-construct-correlates-and-the-process/) linked it to more satisfaction, commitment and trust, and fewer people who quit. Our [servant leadership explainer](https://thesofttrainer.com/blog/what-is-servant-leadership) shows how it sounds in a 1:1.
-- **Coaching develops the person over months.** It works only with a person who wants it, and it does not save this week’s release. The [GROW coaching model](https://thesofttrainer.com/blog/grow-coaching-model) gives the questions.
+- **Coaching develops the person over months.** It works only with a person who wants it, and it does not save this week’s release. The GROW coaching model gives the questions.
 
 The EPM explainer of Goleman’s research gives the main point:
 
@@ -75,7 +75,7 @@ Choose the style by the situation and the person. Five rules cover most talks, a
 1. **If the risk is high and time is short, take the autocratic style.** Give the decision and the reason in one sentence.
 2. **If the team knows more than you, take the democratic style.** Set the date of the decision before the discussion.
 3. **If the person is proven and asks for room, step back.** Agree when you check in; without that date, it is laissez-faire.
-4. **If the person lost the reason, use the transformational style.** Connect the task to a customer or a result.
+4. **If the person lost the reason, use the [transformational style](https://thesofttrainer.com/blog/what-is-transformational-leadership).** Connect the task to a customer or a result.
 5. **If the person wants to grow, coach.** Ask about the next attempt.
 
 ## People feel the style in the talk

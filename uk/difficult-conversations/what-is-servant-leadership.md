@@ -73,9 +73,9 @@
 
 ## Лідерство-служіння і близькі моделі
 
-Лідерство-служіння близьке до трансформаційного лідерства, але фокус інший. Трансформаційний лідер служить баченню і надихає людей до нього; лідер-служитель спершу служить людям.
+Лідерство-служіння близьке до [трансформаційного лідерства](https://thesofttrainer.com/ua/blog/what-is-transformational-leadership), але фокус інший. Трансформаційний лідер служить баченню і надихає людей до нього; лідер-служитель спершу служить людям.
 
-Обидві моделі мають дані. [Метааналіз 85 досліджень за участі 16 803 людей](https://business.uic.edu/academics-research/research-2/centers/ilead-institute-leadership-excellence-development/a-meta-analytic-review-of-servant-leadership-construct-correlates-and-the-process/) пов’язав лідерство-служіння з вищим задоволенням, відданістю і довірою та меншою кількістю звільнень; за тим самим підсумком, працівники довіряли лідерам-служителям більше, ніж трансформаційним. Усі шість стилів поруч показує наше [порівняння стилів лідерства](https://thesofttrainer.com/ua/blog/leadership-styles-compared). Скільки вказівок потрібно одній людині, підкаже [ситуаційне лідерство](https://thesofttrainer.com/ua/blog/situational-leadership-styles).
+Обидві моделі мають дані. [Метааналіз 85 досліджень за участі 16 803 людей](https://business.uic.edu/academics-research/research-2/centers/ilead-institute-leadership-excellence-development/a-meta-analytic-review-of-servant-leadership-construct-correlates-and-the-process/) пов’язав лідерство-служіння з вищим задоволенням, відданістю і довірою та меншою кількістю звільнень; за тим самим підсумком, працівники довіряли лідерам-служителям більше, ніж трансформаційним. Усі шість стилів поруч показує наше [порівняння стилів лідерства](https://thesofttrainer.com/ua/blog/leadership-styles-compared). Скільки вказівок потрібно одній людині, підкаже ситуаційне лідерство.
 
 ## Як SoftTrainer тренує розмову лідера-служителя
 

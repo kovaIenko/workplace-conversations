@@ -2,7 +2,7 @@
 
 Джерело: https://thesofttrainer.com/ua/blog/low-performance-conversation
 
-Руслан Коваленко | Опубліковано: 2026-11-26 | Оновлено: 2026-11-27
+Руслан Коваленко | Опубліковано: 2026-11-26 | Оновлено: 2026-12-24
 
 Розмова про план покращення результатів називає розрив цифрами і знаходить причину. Вона закінчується письмовим планом: одна ціль, одна підтримка і дата перевірки через 30 днів.
 
@@ -35,6 +35,24 @@
 Коротка демонстрація від [Xenium HR](https://www.youtube.com/watch?v=ZLlEqlPsy0k&t=94s) показує ту саму думку: план пишуть разом із працівником, тоді він стає його планом.
 
 Відео: [How to Communicate Corrective Action & Build a Performance Improvement Plan](https://www.youtube.com/watch?v=ZLlEqlPsy0k)
+
+## Формальний PIP не буває першою розмовою
+
+Перша розмова про низький результат - неформальна, і план у ній складають разом. Формальний PIP з’являється лише тоді, коли такі розмови не дали результату. Так це описує посібник для керівників у держслужбі США.
+
+У [посібнику Управління кадрів США (OPM) 2025 року](https://www.opm.gov/policy-data-oversight/performance-management/performance-management-toolkit/best-practices/addressing-and-resolving-poor-performance-quick-guide.pdf) розмова має п’ять кроків, а PIP іде окремим розділом після неї. Ось ці кроки з фразами для нашої менеджерки з продажів:
+
+**Кроки: [OPM, 2025](https://www.opm.gov/policy-data-oversight/performance-management/performance-management-toolkit/best-practices/addressing-and-resolving-poor-performance-quick-guide.pdf). Фрази: SoftTrainer.**
+
+| Крок за OPM | Фраза першої розмови |
+| --- | --- |
+| Почніть із сильної сторони | «Ти добре ведеш складних клієнтів, і я бачу, що ти стараєшся». |
+| Назвіть проблему фактами | «План на жовтень - 1,2 млн, закрито 480 тисяч. Це вже другий місяць». |
+| Вислухайте | «Що, на твою думку, заважає?» |
+| Запропонуйте підтримку | «Яка допомога дасть тобі найбільше: навчання, спільні дзвінки чи менше задач?» |
+| Складіть план разом | «Давай поставимо ціль на місяць і зустрінемося через два тижні, щоб звірити, як іде». |
+
+Формальний план за тим самим посібником має конкретну ціль, підтримку, строк і наслідки, якщо результат не зміниться. ==У першій розмові посібник OPM не згадує наслідків.== Для федеральних службовців США OPM називає типовий строк формального плану: 30 робочих днів.
 
 ## Назвіть розрив цифрами
 
@@ -129,4 +147,5 @@
 - [John Amaechi: Withheld feedback costs you your best people (Giant! with John Amaechi, Substack, 1 March 2026)](https://johnamaechi.substack.com/p/withheld-feedback-costs-you-your)
 - [Сергій Доброжанський: Як проводити зустріч 1:1, коли працівник втрачає мотивацію (DOU, 20 жовтня 2026)](https://dou.ua/forums/topic/62654/)
 - [Forbes Україна: Як надати негативний фідбек. Шість правил від CEO Intellias, Nestle, Novus і Universal Bank (21 жовтня 2024)](https://forbes.ua/lifestyle/yak-nadati-negativniy-fidbek-shist-pravil-konstruktivnogo-zvorotnogo-zvyazku-vid-seo-intellias-nestle-novus-i-universal-bank-21102024-24281)
+- [U.S. Office of Personnel Management: Addressing and Resolving Poor Performance - A Supervisor’s Quick Guide (2025)](https://www.opm.gov/policy-data-oversight/performance-management/performance-management-toolkit/best-practices/addressing-and-resolving-poor-performance-quick-guide.pdf)
 - [Kovalenko, R., & Rohovynska, K. (2026). The Soft Skills Measurement Gap. Zenodo.](https://doi.org/10.5281/zenodo.21791000)

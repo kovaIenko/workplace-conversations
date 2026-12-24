@@ -73,9 +73,9 @@ The second limit is in the room. In a column of 27 November 2026, [Ciarán Casey
 
 ## Servant leadership and near models
 
-Servant leadership is close to transformational leadership, but the focus differs. A transformational leader serves a vision and inspires people to reach it; a servant leader serves the people first.
+Servant leadership is close to [transformational leadership](https://thesofttrainer.com/blog/what-is-transformational-leadership), but the focus differs. A transformational leader serves a vision and inspires people to reach it; a servant leader serves the people first.
 
-Both have data. A [meta-analysis of 85 studies with 16,803 people](https://business.uic.edu/academics-research/research-2/centers/ilead-institute-leadership-excellence-development/a-meta-analytic-review-of-servant-leadership-construct-correlates-and-the-process/) linked servant leadership to more satisfaction, commitment and trust, and fewer people who quit; the same summary says that employees trusted servant leaders more than transformational leaders. For all six styles side by side, see our [comparison of leadership styles](https://thesofttrainer.com/blog/leadership-styles-compared). For the amount of direction that one person needs, use [situational leadership](https://thesofttrainer.com/blog/situational-leadership-styles).
+Both have data. A [meta-analysis of 85 studies with 16,803 people](https://business.uic.edu/academics-research/research-2/centers/ilead-institute-leadership-excellence-development/a-meta-analytic-review-of-servant-leadership-construct-correlates-and-the-process/) linked servant leadership to more satisfaction, commitment and trust, and fewer people who quit; the same summary says that employees trusted servant leaders more than transformational leaders. For all six styles side by side, see our [comparison of leadership styles](https://thesofttrainer.com/blog/leadership-styles-compared). For the amount of direction that one person needs, use situational leadership.
 
 ## How SoftTrainer trains a servant-leader talk
 

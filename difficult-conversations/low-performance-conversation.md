@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/low-performance-conversation
 
-Ruslan Kovalenko | Published: 2026-11-26 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2026-11-26 | Updated: 2026-12-24
 
 A performance improvement plan conversation names the gap with numbers and finds the cause. It ends with a written plan: one goal, one kind of support and a check date in 30 days.
 
@@ -135,4 +135,5 @@ When the informal plan did not change the result. Then bring in HR, give the pla
 - [John Amaechi: Withheld feedback costs you your best people (Giant! with John Amaechi, Substack, 1 March 2026)](https://johnamaechi.substack.com/p/withheld-feedback-costs-you-your)
 - [Сергій Доброжанський: Як проводити зустріч 1:1, коли працівник втрачає мотивацію (DOU, 20 жовтня 2026)](https://dou.ua/forums/topic/62654/)
 - [Forbes Україна: Як надати негативний фідбек. Шість правил від CEO Intellias, Nestle, Novus і Universal Bank (21 жовтня 2024)](https://forbes.ua/lifestyle/yak-nadati-negativniy-fidbek-shist-pravil-konstruktivnogo-zvorotnogo-zvyazku-vid-seo-intellias-nestle-novus-i-universal-bank-21102024-24281)
+- [U.S. Office of Personnel Management: Addressing and Resolving Poor Performance - A Supervisor’s Quick Guide (2025)](https://www.opm.gov/policy-data-oversight/performance-management/performance-management-toolkit/best-practices/addressing-and-resolving-poor-performance-quick-guide.pdf)
 - [Kovalenko, R., & Rohovynska, K. (2026). The Soft Skills Measurement Gap. Zenodo.](https://doi.org/10.5281/zenodo.21791000)
