@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/difficult-conversations-book
 
-Ruslan Kovalenko | Published: 2026-12-08
+Ruslan Kovalenko | Published: 2026-12-08 | Updated: 2026-12-25
 
 Difficult Conversations by Douglas Stone, Bruce Patton and Sheila Heen shows that every hard talk holds three conversations: what happened, feelings and identity. The book explains the structure well; this article shows where managers fail in each conversation and how to practise it aloud.
 

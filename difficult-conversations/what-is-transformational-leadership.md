@@ -93,6 +93,8 @@ Take one row of the table into each of your next four 1:1s, in order. After each
 
 For the questions that fill the rest of the meeting, take our [questions for a one-on-one meeting](https://thesofttrainer.com/blog/one-on-one-meeting).
 
+A hard 1:1 about pay tests the same skills: [how to refuse a salary raise and keep the person](https://thesofttrainer.com/blog/refuse-salary-raise-conversation).
+
 ## Questions and answers
 
 ### What is transformational leadership in simple words?

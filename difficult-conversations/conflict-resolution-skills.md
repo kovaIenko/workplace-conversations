@@ -2,7 +2,7 @@
 
 Source: https://thesofttrainer.com/blog/conflict-resolution-skills
 
-Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-11-27
+Ruslan Kovalenko | Published: 2026-11-24 | Updated: 2026-12-25
 
 Conflict resolution skills are six things that a manager does in a disagreement. Notice it early, hold your reaction, listen, find the interest, say the hard thing and agree a date.
 
@@ -15,7 +15,7 @@ Conflict resolution skills are six things that a manager does in a disagreement.
 
 A team lead with eight engineers sees that two of them stopped talking in the stand-up. She waits for three weeks. Then one of them asks to move to another team. The lead knew what to do, and she did not do it in time.
 
-Conflict resolution is a set of skills, and each skill is a behavior that you can train. This article lists six for a manager. It is part of our [guide to difficult conversations for managers](https://thesofttrainer.com/blog/difficult-conversations).
+Each conflict resolution skill is a behavior that you can train. Here are six for a manager, from our [guide to difficult conversations for managers](https://thesofttrainer.com/blog/difficult-conversations).
 
 ## Conflict resolution skills are six behaviors
 
@@ -38,6 +38,23 @@ Conflict resolution skills are the behaviors that help two sides of a disagreeme
 
 Video: [Conflict at work: Amy Gallo on how to have the hard conversation you have been avoiding](https://www.youtube.com/watch?v=KBqM2O98vCk)
 
+The line manager is the most common first stop. In the [Acas survey of 4,558 people in Great Britain](https://www.acas.org.uk/research-and-commentary/workplace-conflict/prevalence-of-conflict-at-work/report) (August to September 2025), 45% of those with a conflict tried to resolve it with their own line manager and 30% with the other person. Less than 10% took formal internal action.
+
+## Each conflict resolution skill has a signal you can hear
+
+Each skill leaves a sign that you can check during or after the talk. The table gives one for each.
+
+**Our checklist: one signal in the conversation for each of the six skills.**
+
+| Skill | Signal that it worked | Signal that it did not |
+| --- | --- | --- |
+| 1. Notice early | The person names the problem in your first talk | You first hear of it from HR or a transfer request |
+| 2. Hold the first reaction | Your next sentence is a question or a summary | Your next sentence starts with "but" or "actually" |
+| 3. Listen to each side | The person says "yes, that is it" or corrects one detail | The person repeats the same point louder |
+| 4. Find the interest | The person names a need: "I need my estimate to count" | The person names only a demand: "move him off my project" |
+| 5. Say the hard thing directly | The person can repeat the behavior that you described | The person defends their character: "so I am the problem?" |
+| 6. Close with an agreement | Both people can say who does what and the check date | The talk ends with "let us see how it goes" |
+
 ## Employers and employees see conflict differently
 
 Organizations think that they resolve conflict well, and their people do not agree. In [CIPD research of 2024](https://www.cipd.org/uk/about/press-releases/third-employees-workplace-conflict-not-resolved/) with 2,009 UK employers and, in a separate survey, 5,496 workers, 70% of employers said that their procedures for conflict are effective. Among employees who had a conflict in the last 12 months, only 36% said that it was fully resolved.
@@ -50,7 +67,7 @@ The same [CIPD data](https://www.cipd.org/uk/about/press-releases/third-employee
 
 ## Skills 1-3 keep the conversation possible
 
-The first three skills are about the manager, and they come before any solution. The manager notices the conflict, controls the first reaction and listens. If one of them is missing, the two sides defend themselves and the facts stay hidden.
+Skills 1-3 come before any solution, and they depend on the manager alone. Miss one and both people start to defend themselves. Then the facts that you need for skill 4 never come out.
 
 [Jeremy Pollack](https://trainingindustry.com/articles/leadership/training-leaders-to-manage-conflict-on-their-teams/), a social-organizational psychologist and the founder of Pollack Peacebuilding Systems, describes what managers must train. His list is close to skills 3 and 5.
 
@@ -76,7 +93,7 @@ Some experts say that the problem of most teams is too little conflict. Liane Da
 >
 > - Liane Davey, organizational psychologist, author of The Good Fight, [Source](https://lianedavey.com/conflict-debt/)
 
-We agree, and the six skills fit her view. Skill 1 opens a disagreement that people hide. Skill 5 says the thing that nobody says. Resolution means that the two sides reach a decision, and silence is the opposite of that.
+We agree with Davey on this point. Skill 1 brings a hidden disagreement into the open, and skill 5 names what everyone avoids. A team that stays silent keeps the conflict and does not reach a decision.
 
 ## How SoftTrainer trains conflict resolution skills
 
@@ -86,7 +103,7 @@ The manager must credit her win, explain the risk in business terms and agree a 
 
 ## What to do tomorrow
 
-Name one tension in your team that you noticed and did not discuss. Talk to each person alone this week, and start with skill 3: repeat what you heard before you give your view. Write down the agreement and the date of the check.
+Pick one tension in your team that nobody has discussed. Talk to each person alone this week and start with skill 3: repeat what you heard first. Write down the agreement and the check date.
 
 ## Questions and answers
 
@@ -116,4 +133,5 @@ The goal is a decision that both sides can work with. A team that hides its disa
 - [Маріанна Хоніна: Чому гарний конфлікт кращий за штучний мир, або Як правильно конфліктувати на роботі (Happy Monday, 1 липня 2024)](https://happymonday.ua/yak-vyrishuvaty-konflikty)
 - [Саша Фідкевич: Як впоратися з конфліктами в команді: поради менеджерам (Happy Monday, 19 серпня 2022)](https://happymonday.ua/yak-vporatysya-z-konfliktamy-v-komandi)
 - [DOU: Чверть лідів звільнили через конфлікт з керівництвом. Аналітика про скорочення айтівців (12 травня 2025)](https://dou.ua/lenta/articles/job-market-2025-part-3/)
+- [Acas: Prevalence of conflict at work in Great Britain, 2025 (survey by NatCen, August to September 2025, 4,558 respondents)](https://www.acas.org.uk/research-and-commentary/workplace-conflict/prevalence-of-conflict-at-work/report)
 - [Kovalenko, R., & Rohovynska, K. (2026). The Soft Skills Measurement Gap. Zenodo](https://doi.org/10.5281/zenodo.21791000)

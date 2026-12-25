@@ -89,7 +89,7 @@ Some phrases sound kind but make the talk worse. They invite a debate about the 
 - “Next cycle for sure.” It repeats the promise that broke trust twice.
 - “Let’s not take it personally.” For him, it is personal.
 
-If one of these phrases slips out, do not pretend that it did not. Say: “That came out wrong. What I mean is this”, and go back to the real reason. The [moves of tension reduction](https://thesofttrainer.com/blog/de-escalation-skill) help you go back to the facts.
+If one of these phrases slips out, do not pretend that it did not. Say: “That came out wrong. What I mean is this”, and go back to the real reason. The moves of tension reduction help you go back to the facts.
 
 ## Close with his summary, not yours
 
@@ -98,6 +98,8 @@ Ask him to say the agreement in his own words. If his summary differs from yours
 The talk decides whether he still sees a real future on the team.
 
 You can practise this conversation by voice before you have it for real. It takes about ten minutes, and the report shows which goals you reached and how Daniel heard you. The [methodology](https://thesofttrainer.com/methodology) explains how practice and assessment work together.
+
+When the request is about money, the same order holds: [how to refuse a salary raise in 5 steps](https://thesofttrainer.com/blog/refuse-salary-raise-conversation).
 
 ## Questions and answers
 
